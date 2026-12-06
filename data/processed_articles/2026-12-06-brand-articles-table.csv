@@ -1,0 +1,14 @@
+date,company,positive_articles,neutral_articles,negative_articles,total,neg_pct
+2026-12-06,Boston T,10,24,16,50,0.320000
+2026-12-06,CTA,14,13,23,50,0.460000
+2026-12-06,Chicago Transit Authority,27,19,4,50,0.080000
+2026-12-06,DC Metro,7,27,16,50,0.320000
+2026-12-06,MBTA,9,27,14,50,0.280000
+2026-12-06,MTA,10,13,27,50,0.540000
+2026-12-06,Massachusetts Bay Transportation Authority,16,28,6,50,0.120000
+2026-12-06,Metrorail,15,21,14,50,0.280000
+2026-12-06,NYC Subway,2,4,44,50,0.880000
+2026-12-06,OMNY,13,32,5,50,0.100000
+2026-12-06,The L,19,20,11,50,0.220000
+2026-12-06,The T,20,21,9,50,0.180000
+2026-12-06,Washington Metropolitan Area Transit Authority,14,31,5,50,0.100000
