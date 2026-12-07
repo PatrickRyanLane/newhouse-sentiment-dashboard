@@ -5291,3 +5291,15 @@ date,company,total,negative_articles,neutral_articles,positive_articles
 2026-12-06,The L,50,11,20,19
 2026-12-06,The T,50,9,21,20
 2026-12-06,Washington Metropolitan Area Transit Authority,50,5,31,14
+2026-12-07,Boston T,50,16,25,9
+2026-12-07,CTA,50,27,14,9
+2026-12-07,Chicago Transit Authority,50,5,18,27
+2026-12-07,MBTA,50,11,34,5
+2026-12-07,MTA,50,28,14,8
+2026-12-07,Massachusetts Bay Transportation Authority,50,7,27,16
+2026-12-07,Metrorail,50,16,20,14
+2026-12-07,NYC Subway,50,49,1,0
+2026-12-07,OMNY,50,5,33,12
+2026-12-07,The L,50,8,17,25
+2026-12-07,The T,50,11,27,12
+2026-12-07,Washington Metropolitan Area Transit Authority,50,7,30,13
